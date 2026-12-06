@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="An interactive seven-dimensional vector club finder for VIT Chennai.">
+  <title>VIBE//VECTOR — VIT Chennai Club Finder</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="webgl.css">
+</head>
+<body>
+  <canvas id="tunnel" aria-hidden="true"></canvas><div class="grain" aria-hidden="true"></div>
+  <div class="cursor-dot" aria-hidden="true"></div><div class="cursor-ring" aria-hidden="true"><i></i></div>
+  <header class="shell nav"><a class="brand" href="#top">VIBE<span>//</span>VECTOR</a><span class="nav-meta"><i class="live-dot"></i>VECTOR ENGINE / LIVE</span><a class="nav-link" href="#mapper">BUILD YOUR VECTOR <span>↘</span></a></header>
+  <main id="top" class="shell">
+    <section class="hero"><div class="hero-copy"><p class="eyebrow"><span></span>VIT CHENNAI / CLUB FINDER</p><h1>Find the club<br>in your <em>orbit.</em></h1><p class="hero-intro">Turn your interests into a seven-dimensional vector, then see which VIT Chennai club travels in the same direction.</p><a class="orbit-button" href="#mapper">BUILD MY VECTOR <b>↘</b></a></div><div class="hero-orb" aria-hidden="true"><i class="orb-ring"></i><i class="orb-ring orb-ring-b"></i><i class="orb-ring orb-ring-c"></i><i class="orb-core"></i></div><p class="scroll-note">SCROLL TO TUNE <span>↓</span></p></section>
+    <section id="mapper" class="mapper"><div class="section-heading"><p class="eyebrow"><span></span>01 / VIBE INPUT</p><h2>Shape your<br><em>signal.</em></h2><p class="mapper-intro">Move the serpentine controls. Each dimension becomes one coordinate in your preference vector.</p></div><div id="sliders" class="sliders" aria-label="Club preference controls"></div><div class="vector-readout"><div><span>YOUR 7D VECTOR</span><strong id="vectorValue">[ 8, 6, 5, 4, 7, 6, 8 ]</strong></div><p>All comparisons use the same seven dimensions: tech, creative work, language, physical activity, time load, competition and collaboration.</p></div></section>
+    <section class="matches"><div class="matches-top"><div><p class="eyebrow"><span></span>02 / NEAREST NEIGHBOURS</p><h2>Closest<br><em>clusters.</em></h2></div><p id="matchBlurb">Your nearest club vector will appear here.</p></div><div id="cards" class="cards"></div></section>
+    <section id="lab" class="lab"><div class="lab-intro"><div><p class="eyebrow"><span></span>03 / OPEN THE BLACK BOX</p><h2>Match is<br><em>geometry.</em></h2></div><p>Each recommendation uses dot products, vector magnitude, cosine similarity and projection. Pick any club card to inspect the calculation.</p></div><div class="math-console"><div class="console-top"><span id="selectedClub">IEEE ROBOTICS</span><span>LIVE CALCULATION</span></div><div class="vector-stage"><svg id="vectorSvg" viewBox="0 0 580 350" role="img" aria-label="Your vector compared with the club vector"></svg><div class="stage-key"><span class="key-you"></span>YOU <span class="key-club"></span>CLUB</div></div><div class="calculations"><article class="calc"><span class="calc-no">01 /</span><h3>Dot product</h3><p>Multiply matching coordinates, then add the results.</p><code id="dotMath"></code><strong id="dotResult"></strong></article><article class="calc"><span class="calc-no">02 /</span><h3>Magnitude</h3><p>Measures the intensity of each vector.</p><code id="magMath"></code><strong id="magResult"></strong></article><article class="calc"><span class="calc-no">03 /</span><h3>Cosine match</h3><p>Compares the direction, not just the size.</p><code id="cosMath"></code><strong id="cosResult"></strong></article><article class="calc"><span class="calc-no">04 /</span><h3>Projection</h3><p>Shows the shared part of both signals.</p><code id="projMath"></code><strong id="projResult"></strong></article></div></div></section>
+    <section class="outro"><p class="eyebrow"><span></span>YOUR NEXT ORBIT</p><h2>Make your<br>signal <em>matter.</em></h2><a class="orbit-button" href="#mapper">RETUNE MY VECTOR <b>↗</b></a><p class="source-note">The club vectors are curated illustrative profiles. Use them as a starting point, then explore clubs and meet the people behind them.</p></section>
+  </main>
+  <footer class="shell"><span>VIBE//VECTOR / VIT CHENNAI</span><b>SCROLL VELOCITY: <span id="velocity">0.00</span></b><span>2026</span></footer>
+  <script src="app.js"></script>
+</body>
+</html>
